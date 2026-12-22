@@ -1,18 +1,18 @@
 {
-  "version": "1.1.8",
-  "sha256": "7fb3414ce627bdb8b8f981f8d215ca4f9198ee1bea129bddf6c64210ae96e1dd",
-  "size": 135917359,
-  "url": "/api/client/launcher-package-files/7fb3414ce627bdb8b8f981f8d215ca4f9198ee1bea129bddf6c64210ae96e1dd/MSPlus-Update.msup",
+  "version": "1.1.9",
+  "sha256": "f159ff0e21d6bc3d8e5941ac6540a8eb51283f341c74df24acaaaf29b1317166",
+  "size": 135922479,
+  "url": "/api/client/launcher-package-files/f159ff0e21d6bc3d8e5941ac6540a8eb51283f341c74df24acaaaf29b1317166/MSPlus-Update.msup",
   "files": [
     {
       "name": "MSPlus-Launcher.exe",
-      "size": 135453184,
-      "sha256": "20544defaf260a630ea5316e3ebc43bfff3b4be42aa10e647062c9796c996c18"
+      "size": 135458304,
+      "sha256": "ba005bd000b398436d32ea0bdccefcb80532db84b83965eeaf2922c52f88e42a"
     },
     {
       "name": "MSPlus-Updater.exe",
       "size": 463872,
-      "sha256": "934e0d792ae842526edfeb8c35b57a5643e855af82aa5fe323014e1f6c1b1f1c"
+      "sha256": "f63539e7bb20a391e01d1bcc8d9fa870dbf40b330a80dcf823260c39b8bc676e"
     }
   ]
 }
